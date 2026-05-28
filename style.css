@@ -1,0 +1,645 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #111;
+}
+
+/* Encabezado */
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+header .btn {
+    background-color: #e63946;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+header .btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Grid de productos */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.card .precio {
+    font-size: 18px;
+    color: #e63946;
+    font-weight: bold;
+}
+
+.card .info {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.card .btn {
+    display: inline-block;
+    background-color: #000;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.card .btn:hover {
+    background-color: #e63946;
+}
+
+/* Carrito y estados vacíos */
+.empty-state {
+    text-align: center;
+    padding: 50px;
+    background-color: #fff;
+    margin: 40px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.empty-state h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    font-size: 16px;
+    color: #555;
+}
+
+.empty-state .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.empty-state .btn:hover {
+    background-color: #e63946;
+}
+
+/* Login y panel admin */
+.login, .panel {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.login h2, .panel h2 {
+    margin-bottom: 20px;
+}
+
+.login input, .panel input, .panel textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    display: block;
+}
+
+.login button, .panel button {
+    width: 90%;
+    padding: 12px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login button:hover, .panel button:hover {
+    background-color: #e63946;
+}
+
+/* Mensajes */
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Contenedor principal */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #343a40;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+header .btn {
+    background-color: #ffc107;
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+header .btn:hover {
+    background-color: #e0a800;
+}
+
+/* Mensajes */
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+    font-weight: bold;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 10px auto;
+    width: 80%;
+    text-align: center;
+}
+
+/* Tarjeta del producto */
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.card .precio {
+    font-size: 18px;
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Formulario */
+form {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form input {
+    width: 90%;        /* más estrecho */
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Header especial para index */
+.header-checkout {
+    display: flex;
+    justify-content: space-between; /* separa carrito a la izquierda y logo a la derecha */
+    align-items: center;
+    background-color: #343a40;
+    padding: 15px 30px;
+}
+
+.header-checkout .logo {
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+.header-checkout .carrito-btn {
+    background-color: #28a745;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.header-checkout .carrito-btn:hover {
+    background-color: #218838;
+}
+/* Header especial para carrito */
+.header-carrito {
+    display: flex;
+    justify-content: space-between; /* logo a la izquierda, botón a la derecha */
+    align-items: center;
+    background-color: #343a40;
+    padding: 15px 30px;
+}
+.header-carrito .logo {
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+.header-carrito .volver-btn {
+    background-color: #ffc107; /* amarillo */
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.header-carrito .volver-btn:hover {
+    background-color: #e0a800;
+}
+/* Header especial para checkout */
+.header-checkout-final {
+    display: flex;
+    justify-content: space-between; /* título a la izquierda, botón a la derecha */
+    align-items: center;
+    background-color: #343a40;
+    padding: 15px 30px;
+}
+
+.header-checkout-final .logo {
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+.header-checkout-final .volver-btn {
+    background-color: #ffc107; /* amarillo */
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header-checkout-final .volver-btn:hover {
+    background-color: #e0a800;
+}
+/* Buscador */
+.buscador {
+    text-align: center;
+    margin: 20px;
+}
+
+.buscador input {
+    width: 250px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.buscar-btn {
+    background-color: #007bff;
+    color: #fff;
+    margin-left: 10px;
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.buscar-btn:hover {
+    background-color: #0056b3;
+}
+/* ===== Fondo con video o imagen ===== */
+.video-bg {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1; /* detrás del contenido */
+    object-fit: cover;
+}
+
+/* Si prefieres imagen en lugar de video */
+body {
+    background: url('tu-imagen.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* ===== Login ===== */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.login-title {
+    font-size: 36px;
+    color: #32d2e4;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 6px rgba(107, 111, 105, 0.815);
+    animation: slideDown 1.5s ease forwards;
+}
+
+.login-btn {
+    background-color: #0eb208;
+    color: #12b9d3f0;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    animation: fadeUp 1.5s ease forwards;
+    animation-delay: 1s;
+}
+
+.login-btn:hover {
+    background-color: #388115;
+    transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* ===== Login simple ===== */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #646b31, #2c7986);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.login-title {
+    font-size: 32px;
+    color: #000000;
+    margin-bottom: 30px;
+    animation: slideDown 1.5s ease forwards;
+}
+
+.login-btn {
+    background-color: #2e85b1bc;
+    color: #000;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    animation: fadeUp 1.5s ease forwards;
+    animation-delay: 1s;
+}
+
+.login-btn:hover {
+    background-color: #ddd;
+    transform: scale(1.05);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* Contenedor centrado */
+.checkout-card {
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Imagen centrada y más grande */
+.checkout-img img {
+    width: 260px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.checkout-img img:hover {
+    transform: scale(1.08);
+}
+
+/* Nombre del producto */
+.checkout-info h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #000;
+    text-transform: uppercase;
+    margin: 20px 0 10px;
+    letter-spacing: 1px;
+}
+
+/* Precio debajo del producto */
+.checkout-info .precio {
+    font-size: 24px;
+    font-weight: 900;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+/* Selector de tallas redondo */
+.tallas-grid {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.talla-btn {
+    background-color: #f5f5f5;
+    border: 2px solid #000;
+    color: #000;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* redondo */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.talla-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.talla-btn.active {
+    background-color: #000;
+    color: #fff;
+    transform: scale(1.1);
+}
+.btn.comprar {
+  background-color: #28a745;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+.btn.comprar:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+/* Animación slideUp */
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Clase que aplica la animación */
+.slide-up {
+    animation: slideUp 0.8s ease forwards;
+}
